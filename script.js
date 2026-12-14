@@ -4,8 +4,8 @@
 // ===================================
 
 const menu = [
-    { id: 1, nama: "Choco Sundae", kategori: "Ice Cream", harga: 15000 },
-    { id: 2, nama: "Strawberry Sundae", kategori: "Ice Cream", harga: 15000 },
+    { id: 1, nama: "MieNesia Manis", kategori: "Mie", harga: 10000 },
+    { id: 2, nama: "MieNesia Gurih", kategori: "Mie", harga: 10000 },
     { id: 3, nama: "Mango Sundae", kategori: "Ice Cream", harga: 18000 },
     { id: 4, nama: "Oreo Sundae", kategori: "Ice Cream", harga: 18000 },
     { id: 5, nama: "Chocolate Milk Tea", kategori: "Minuman", harga: 12000 },
